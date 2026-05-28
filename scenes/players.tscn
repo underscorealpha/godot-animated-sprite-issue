@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cy0nys5ah74m6"]
+
+[ext_resource type="PackedScene" uid="uid://bjto84cd8cdwx" path="res://scenes/character.tscn" id="1_1l16o"]
+[ext_resource type="Script" uid="uid://8fkkmlv3v8in" path="res://scripts/players.gd" id="1_q2hk0"]
+
+[node name="players" type="Node2D" unique_id=706174627]
+script = ExtResource("1_q2hk0")
+
+[node name="character" parent="." unique_id=1553472532 instance=ExtResource("1_1l16o")]
+
+[node name="Camera2D" type="Camera2D" parent="character" unique_id=10372471]
+zoom = Vector2(2, 2)

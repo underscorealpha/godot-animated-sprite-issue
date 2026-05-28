@@ -1,0 +1,1 @@
+# godot-animated-sprite-issue
